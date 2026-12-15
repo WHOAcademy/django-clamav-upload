@@ -4,12 +4,13 @@ A virus scanning file upload handler for the Django framework
 
 ## Changelog
 
+- 0.1.4: Upgrade Django to 5.2.20 for the December 2026 security fixes.
 - 0.1.3: Support Django 5.2.18 on Python 3. Added the missing `AllowedContentType` migration, declared `python-magic` as a dependency, and replaced Python 2 / pre-Django 4 APIs.
 - Instead of creating the clamav connection object using `pyclamd.ClamdAgnostic()`, updated the code to get the TCP values from the settings and updated the connectio using `pyclamd.ClamdNetworkSocket(self.IP,3310)`
 
 ## Prerequisites
 
-- Python 3.10+ and Django 5.2.18
+- Python 3.10+ and Django 5.2.20
 - A reachable ``clamav-daemon`` (``clamd``); configure its address with ``CLAMD_TCP_ADDR`` / ``CLAMD_TCP_SOCKET``
 - ``libmagic`` (used by ``python-magic`` for content-type checks)
 

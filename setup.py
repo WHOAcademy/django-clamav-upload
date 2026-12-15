@@ -2,7 +2,7 @@ from setuptools import find_packages, setup
 
 setup(
     name='django-clamav-upload',
-    version='0.1.3',
+    version='0.1.4',
     packages=find_packages(exclude=['tests', 'tests.*']),
     url='https://github.com/musashiXXX/django-clamav-upload',
     download_url='https://github.com/musashiXXX/django-clamav-upload/tarball/0.1.2',
@@ -13,7 +13,7 @@ setup(
     long_description='README.md',
     python_requires='>=3.10',
     install_requires=[
-        'Django==5.2.18',
+        'Django==5.2.20',
         'pyClamd==0.3.17',
         'python-magic>=0.4.18',
     ],
